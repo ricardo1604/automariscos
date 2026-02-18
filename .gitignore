@@ -1,0 +1,8 @@
+/vendor/              # Equivalente a node_modules (si usa Composer)
+.env                  # Variables de entorno (credenciales de DB)
+/public/storage/      # Archivos subidos por usuarios (si aplica)
+config.local.php      # Si hay configs hardcodeadas, ignóralas
+.idea/                # Si usas IntelliJ/PhpStorm
+.vscode/              # Si usas VS Code
+*.log
+.DS_Store
